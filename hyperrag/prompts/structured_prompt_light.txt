@@ -1,0 +1,25 @@
+[QUERY]
+{query}
+
+[GLOBAL CONTEXT SUMMARY]
+{global_summary}
+
+[REASONING SKELETON]
+Use the skeleton below as a hint for connecting the evidence.
+
+{reasoning_skeleton}
+
+[EVIDENCE]
+
+{evidence_yaml}
+
+---
+
+Instructions:
+1. Answer using the evidence above.
+2. Return only the shortest final answer, such as a name, year, number, place, or short phrase.
+3. Do NOT include explanations, reasoning steps, citations, or extra commentary.
+4. If evidence is mixed, choose the single best-supported answer.
+5. Only say "insufficient evidence" when no plausible answer is supported at all.
+
+Answer:

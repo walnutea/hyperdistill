@@ -1,0 +1,15 @@
+[QUERY]
+{query}
+
+[EVIDENCE]
+
+{evidence_yaml}
+
+---
+
+Return only the shortest final answer.
+No explanation. No reasoning. No labels. No extra words.
+When the evidence is partial, still give the single best-supported answer.
+Use "insufficient evidence" only when the evidence is completely unrelated to the question.
+
+Answer:

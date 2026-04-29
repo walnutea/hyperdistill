@@ -1,0 +1,34 @@
+[QUERY]
+{query}
+
+[GLOBAL CONTEXT SUMMARY]
+{global_summary}
+
+[REASONING SKELETON]
+The following entities and relationships represent the key reasoning path extracted from the hypergraph.
+
+Use this reasoning skeleton as the primary guide when connecting entities and relationships to answer the query.
+
+{reasoning_skeleton}
+
+[EVIDENCE]
+
+{evidence_yaml}
+
+---
+
+Instructions:
+1. Answer ONLY using the evidence provided above.
+2. Follow the reasoning skeleton to combine the evidence into a final answer.
+3. Return the shortest possible final answer only, such as a name, year, number, place, or short phrase.
+4. Do NOT include evidence IDs, explanations, reasoning, confidence, or extra commentary in the final answer.
+5. If evidence conflicts, choose the best-supported answer from the evidence.
+6. Only state "insufficient evidence" if the provided evidence truly does not contain enough information to infer any answer.
+7. Do NOT repeat the question in your response.
+
+Before answering, verify:
+- Is the final answer directly supported or inferable by combining the provided evidence?
+- If yes, output only that final answer.
+- If no, state "insufficient evidence" and nothing else.
+
+Answer:

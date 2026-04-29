@@ -1,0 +1,17 @@
+# Baseline Prompt Template (Original Hyper-RAG)
+# This is the original format from operate.py
+
+{context_data}
+
+---
+Role: You are a helpful assistant responding to questions based on provided data.
+Task: Generate a response of no more than {response_max_length} tokens to the query below.
+Use only the data provided in the context to answer the query.
+Return the shortest possible final answer only, such as a name, year, number, place, or short phrase.
+Do NOT include explanations or reasoning.
+Only state "insufficient evidence" if the provided context truly does not contain enough information to infer an answer.
+Do NOT repeat the question in your response.
+
+{query}
+
+Response:

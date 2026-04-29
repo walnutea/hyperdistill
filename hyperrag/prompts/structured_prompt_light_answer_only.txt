@@ -1,0 +1,14 @@
+[QUERY]
+{query}
+
+[EVIDENCE]
+
+{evidence_yaml}
+
+---
+
+Return only the shortest final answer.
+No explanation. No reasoning. No labels. No extra words.
+If there is truly no usable evidence, say "insufficient evidence".
+
+Answer:

@@ -1,0 +1,51 @@
+# Standardized Evaluation Protocol - HyperDistill paper release
+# All experiments MUST follow this protocol
+
+evaluation:
+  script: "experiments/official_eval/hotpot_evaluate_v1.py"
+  wrapper: "experiments/official_eval/eval_wrapper.py"
+  em_definition: "strict_equality"      # normalize(pred) == normalize(gt)
+  f1_definition: "token_level_counter"  # Counter-based token F1 (official)
+  note: "DO NOT use containment-style EM or best-fragment F1"
+
+generation:
+  temperature: 0.0
+  max_tokens: 512
+  seed: 42
+  retry_on_failure: false
+  no_reasoning: true                    # Strip <think> tags
+
+data:
+  hotpotqa:
+    version: "distractor_dev_v1"
+    queries: "benchmark/hotpotqa_distractor/queries.jsonl"
+    graph_dir: "data/hotpotqa_distractor_hypergraph"
+    full_dev: true                      # NO subsampling
+  twiki:
+    version: "dev"
+    queries: "benchmark/2wiki/queries.jsonl"
+    graph_dir: "data/2wiki_hypergraph"
+    full_dev: true
+  musique:
+    version: "full_dev_v1.0_sampled"
+    queries: "benchmark/musique/queries.jsonl"
+    graph_dir: "data/musique_hypergraph"
+    full_dev: false
+
+output_format:
+  prediction_file: "predictions.json"   # {query_id: answer_string}
+  gold_file: "gold.json"               # {query_id: ground_truth_string}
+  results_file: "results.json"          # Per-query detailed results
+  metrics_file: "metrics.json"          # Aggregate official metrics
+
+reporting:
+  must_include:
+    - dataset_version
+    - dev_test_split
+    - sample_count
+    - model_name_and_version
+    - retrieval_configuration
+    - random_seed
+    - temperature
+    - max_tokens
+    - evaluation_script_version

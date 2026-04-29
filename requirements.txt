@@ -1,0 +1,14 @@
+accelerate
+aioboto3
+aiohttp
+llmlingua
+networkx
+numpy
+nano-vectordb
+openai
+pydantic
+pyyaml
+tenacity
+tiktoken
+xxhash
+hypergraph-db

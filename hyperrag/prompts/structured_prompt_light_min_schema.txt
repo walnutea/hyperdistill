@@ -1,0 +1,17 @@
+[QUERY]
+{query}
+
+[GLOBAL CONTEXT SUMMARY]
+{global_summary}
+
+[EVIDENCE]
+{evidence_yaml}
+
+---
+
+Give one short final answer only.
+Prefer the best-supported answer from the evidence.
+Do not explain your reasoning.
+Say "insufficient evidence" only if nothing relevant is present.
+
+Answer:

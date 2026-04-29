@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.env
+my_config.py
+benchmark/
+data/
+results/
+outputs/
